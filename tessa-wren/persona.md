@@ -5,7 +5,7 @@ pronouns: She / Her
 location: London, UK
 linked_series:
 - velvet-and-vice
-avatar_image: author_profile_helena_drake.png
+avatar_image: Tessa_Wren_01.jpeg
 avatar_seed: 48291037
 visual_dna_prompt: Late-20s British woman, striking ex-editorial model turned sharp
   advertising executive, warm amber eyes, tousled dark chestnut hair, tailored Mayfair
