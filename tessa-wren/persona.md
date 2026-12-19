@@ -6,15 +6,23 @@ age: '28'
 location: London, UK
 linked_series:
 - velvet-and-vice
-avatar_image: ''
+avatar_image: author_profile_helena_drake.png
 avatar_seed: 48291037
-visual_dna_prompt: Late-20s British woman, striking ex-editorial model turned sharp advertising executive, warm amber eyes, tousled dark chestnut hair, tailored Mayfair blazer over silk camisole, candlelit Soho members-club backdrop, confident knowing half-smile
+visual_dna_prompt: Late-20s British woman, striking ex-editorial model turned sharp
+  advertising executive, warm amber eyes, tousled dark chestnut hair, tailored Mayfair
+  blazer over silk camisole, candlelit Soho members-club backdrop, confident knowing
+  half-smile
 voice_tts_id: vv_emma
 substack_name: ''
 substack_url: ''
-substack_tagline: High-flying London nights, behind-the-scenes desires & unapologetic adult fiction.
+substack_tagline: ''
 substack_post_email: ''
-handles: {}
+handles:
+  substack: ''
+  instagram: ''
+  bluesky: ''
+  tiktok: ''
+  website: ''
 ---
 
 # Author Persona Dossier: Tessa Wren
