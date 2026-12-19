@@ -2,7 +2,6 @@
 id: tessa-wren
 pen_name: Tessa Wren
 pronouns: She / Her
-age: '28'
 location: London, UK
 linked_series:
 - velvet-and-vice
@@ -23,6 +22,7 @@ handles:
   bluesky: ''
   tiktok: ''
   website: ''
+dob: '1998-06-18'
 ---
 
 # Author Persona Dossier: Tessa Wren

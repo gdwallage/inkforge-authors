@@ -2,7 +2,6 @@
 id: helena-drake
 pen_name: Helena Drake
 pronouns: She / Her
-age: '50'
 location: Birmingham & rural Shropshire (Welsh Marches), UK
 linked_series:
 - suburban-secrets
@@ -23,6 +22,7 @@ handles:
   bluesky: '@helenadrake.bsky.social'
   tiktok: '@helenadrakewrites'
   website: helenadrake.com
+dob: '1976-04-14'
 ---
 
 # Author Persona Dossier: Helena Drake
