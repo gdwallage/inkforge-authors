@@ -1,0 +1,10 @@
+# Gary (David) Wallage — Career & Author Timeline
+
+- **Early Career (~1991–2016):** Enterprise & solution architecture across UK government, financial services, oil & gas, transport, and major infrastructure — including Inland Revenue Windows NT rollout (69,000 workstations, 600 sites, 12 months), IBM Account Chief Architect ($100M insurance solution), Heathrow Terminal 5 (£4bn, Global Architect), Capgemini Chief Architect & Acting CTO on the Heathrow account (up to 80 architects indirectly), CITB Blue Prism automation (>£1M/yr savings), and Interserve Office 365 network re-architecture (£500k/yr savings).
+- **May 2017 – Jun 2020:** Chief Architect, **Defra** (Bristol / Hybrid) — EU Exit architecture triumvirate, Digital Transformation Programme, pan-Defra AWS/Azure Cloud Ecosystem, Orbus iServer + ArchiMate 3 practice, 5-year Environment Agency roadmap.
+- **Sep 2019 – Present:** Founder & Freelance Photographer, **Gary Wallage Photography** (Swindon, UK).
+- **Jun 2020 – Jul 2022:** Enterprise Architect, **UK Research and Innovation (UKRI)** — Lead EA for Innovate UK ACE programme (Salesforce), first Design Authority & ADR practice, Natural Person vs. Legal Entity information architecture.
+- **Jul 2022 – Oct 2025:** Head of Enterprise Architecture & Business Analysis, **UK Shared Business Services (UK SBS)** — 12 BAs, 6 matrixed architects, £1M–£3M change budgets, *Enabling Technology Strategy 2025–2030*, EA Board chair, SHARP (Oracle EBS replacement, live June 2025, GOV.UK One Login), Acting Chief Change Officer.
+- **Nov 2025 – Present:** Senior Enterprise Architect & Portfolio Lead, **Synechron | ServiceNow** — Bravo AI Lab lead, CTO-sponsored **AI@Work** programme, originated **Frontier Deployment Engine** (air-gapped agentic AI appliance for regulated banks).
+- **Sep 2026:** Formal diagnosis of Autism Spectrum Disorder (ASD), crystallising the "spiky profile" systems-thinking leadership lens and LinkedIn essays (*The Human Exception Handler*).
+- **Jan 2027:** Available for next permanent or contract leadership engagement (sooner by agreement).
