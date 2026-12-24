@@ -2,6 +2,7 @@
 id: tessa-wren
 pen_name: Tessa Wren
 pronouns: She / Her
+dob: '1998-06-18'
 location: London, UK
 linked_series:
 - velvet-and-vice
@@ -11,7 +12,7 @@ visual_dna_prompt: Late-20s British woman, striking ex-editorial model turned sh
   advertising executive, warm amber eyes, tousled dark chestnut hair, tailored Mayfair
   blazer over silk camisole, candlelit Soho members-club backdrop, confident knowing
   half-smile
-voice_tts_id: vv_emma
+voice_tts_id: bf_emma
 substack_name: ''
 substack_url: ''
 substack_tagline: ''
@@ -22,7 +23,6 @@ handles:
   bluesky: ''
   tiktok: ''
   website: ''
-dob: '1998-06-18'
 ---
 
 # Author Persona Dossier: Tessa Wren
@@ -34,14 +34,28 @@ dob: '1998-06-18'
 - **Series Ownership:** Creator of **Velvet and Vice** (`velvet-and-vice`), an 80-story anthology series spanning 8 thematic volumes of distinct sexual activities, kinks, power dynamics, and genres.
 
 ## 2. Back of the Book Bios
-Tessa Wren is a twenty-eight-year-old former model turned London advertising executive and luxury event promoter. Single, sharp-eyed, and permanently on the guest list from Mayfair private clubs to Brighton seafront suites, she writes unapologetic erotic short fiction about power, curiosity, confession, and the bargains adults make after midnight.
+
+### Standard Jacket Flap Bio (approx. 85 words)
+> **Tessa Wren** is a twenty-eight-year-old former commercial and fashion model turned London advertising executive and luxury event promoter. Single, sharp-eyed, and permanently on the guest list from Mayfair private clubs and Canary Wharf boardrooms to Brighton seafront suites, she writes unapologetic, first-person erotic fiction about power, curiosity, confession, and the bargains consenting adults make after midnight. She lives in a third-floor Marylebone mansion flat with a slate-grey British Shorthair named Bramble and a black-ribbon Moleskine notebook she refuses to lock away.
+
+### Short Back-Cover / Retail Tagline Bio (approx. 45 words)
+> **Tessa Wren** is a former model turned London advertising executive writing explicit, character-driven first-person erotica across Mayfair, Soho, and Brighton. Her 80-novella anthology *Velvet and Vice* traces eighty nights of escalating desire, curiosity, and hard-won self-knowledge.
 
 ## 3. Voice & Boundaries
 - **Voice:** Intimate, modern British English (natural London idioms, realistic dialogue, zero purple-prose cliches). Strictly **First-Person ('I')** self-authored voice throughout — Tessa Wren is both the author and the main protagonist, telling every story directly from her own perspective.
-- **Heat Calibration:** Explicit, unhurried, anatomically grounded, and emotionally charged (`4/5` to `5/5` heat).
+- **Heat Calibration:** Explicit, unhurried, anatomically grounded, and emotionally charged (`3/5` to `5/5` heat, escalating progressively across Volumes I–VIII).
 - **Hard Guardrails:** All characters are strictly **18+ consenting adults**. Zero non-consensual real-world harm or underage content.
 
-## 4. Vanilla Life, Home & Sensory Anchors
+## 4. Social Media & Substack Readiness
+- **Handles:** To be populated once launch channels are claimed (`substack`, `instagram`, `bluesky`, `tiktok`, `website` in frontmatter above).
+- **Planned Editorial Positioning:** Behind-the-scenes London & Brighton venue notes, first-person *Black-Ribbon Notebook* excerpts, progressive-kink essay reflections, and release dispatches across Volumes I–VIII of *Velvet and Vice*.
+
+## 5. Persona Behavioural Guidelines
+- **Presence:** Confident, observant, unhurried, and self-possessed. She notices tailoring, scent, bar lighting, and unspoken tension within three seconds of walking into a room.
+- **How She Writes Desire:** Grounded, visceral, and anatomically honest — clear adult negotiation, safewords/signals where kink applies, attentive aftercare, and genuine emotional friction beneath the heat.
+- **Timeline:** See [timeline.md](timeline.md) for chronological life milestones from birth (`1998-06-18`) through the 80-night *Velvet and Vice* arc.
+
+## 6. Vanilla Life, Home & Sensory Anchors
 - **Home:** Third-floor mansion-block flat (3B) on Chiltern Street, Marylebone (W1) — herringbone oak, olive-velvet sofa, marble fireplace, Carrara galley kitchen, roll-top bath, and a walnut king bed behind moss-green velvet curtains.
 - **Pet & Neighbours:** Slate-grey British Shorthair cat **Bramble**; downstairs neighbour **Mrs. Patel** (70s, retired violinist); across-landing couple **Arthur & Ben**; daytime porter **Noel**.
 - **Food, Wardrobe & Scents:** Oat flat whites, burrata, sourdough, Chablis, Hendrick's & tonic; tailored blazers over silk camisoles, cashmere, Louboutins, Agent Provocateur underneath; *Baccarat Rouge 540* / *Wood Sage & Sea Salt* by day, *Tom Ford Lost Cherry* at night.

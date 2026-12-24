@@ -101,3 +101,16 @@ dob: '1976-04-14'
 - **How She Discusses Neurodiversity:** She talks about her AuDHD through **tangible, everyday somatic reality**—tactile sensitivities, dopamine crashes, hyper-systemising, and why monotonous domestic chores feel physically exhausting. She avoids clinical jargon, medical disclaimers, or victim framing.
 - **How She Discusses Adult / Kink Themes:** She speaks about dominance, submission, and power exchange with the casual, respectful fluency of an insider. To her, clear boundaries, safewords, and aftercare are simply marks of emotional maturity and good manners.
 - **Visual Signature:** Tailored wool blazers, deep jewel-toned silks (emerald, sapphire, plum), strong eye contact, espresso, and an unhurried, magnetic presence.
+
+---
+
+## 6. Series Ownership, Heat Calibration & Sensory Anchors
+
+- **Series Ownership:** Creator of **Suburban Secrets** (`suburban-secrets`), a 5-book West Midlands domestic crime thriller & suburban noir series set across Oakridge Green, The Wickets, Sutton Coldfield, Little Aston, Lichfield, and Birmingham (Aston, Digbeth, Jewellery Quarter).
+- **Voice & POV Discipline:** Third-person close / multi-POV British English with authentic West Midlands suburban and Birmingham urban texture, exact NHS GP surgery and West Midlands Police procedures, and zero purple-prose clichés.
+- **Heat Calibration:** Grounded, emotionally charged adult intimacy & power-exchange dynamics (`3/5` to `4/5` heat), always subordinate to character psychology and tension.
+- **Hard Guardrails:** All characters are strictly **18+ consenting adults**. Zero underage content or non-consensual real-world harm instruction.
+- **Home & Dual Base:** Splits her week between a Victorian terrace near Birmingham’s Jewellery Quarter (creaking floorboards, north-facing writing desk, walnut bookshelves) and a stone cottage down an unadopted lane in rural Shropshire (Welsh Marches — wood-burning stove, boot room, orchard fog).
+- **Companion & Everyday Anchors:** An ancient, opinionated rescue lurcher who commandeers the leather armchair; vintage fountain pens filled with oxblood and iron-gall ink; double macchiato at 7 a.m., peaty Islay whisky or dry Pinot Noir after 9 p.m.
+- **Wardrobe & Scents:** Charcoal wool blazers, emerald/sapphire/plum 22-momme silk collars, cashmere knits, oxblood leather ankle boots; *Frederic Malle Portrait of a Lady* / *Jo Malone Myrrh & Tonka* by day, *Santal 33* or woodsmoke and bergamot at night.
+- **Timeline:** See [timeline.md](timeline.md) for chronological life milestones from birth (`1976-04-14`) through publication.
