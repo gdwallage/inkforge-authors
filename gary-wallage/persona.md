@@ -1,31 +1,27 @@
 ---
 id: gary-wallage
 pen_name: Gary Wallage
-full_name: Gary (David) Wallage, BSc, MBCS
 pronouns: He / Him
-birth_year: 1970
+dob: '1970-02-09'
 location: Swindon, Wiltshire, England, United Kingdom
 linked_series:
 - enterprise-architecture
 - linkedin-tech-and-ai
 - photography-journal
 avatar_image: Gary-Wallage-22.jpg
+avatar_seed: 48291037
+visual_dna_prompt: ''
 voice_tts_id: bm_george
 substack_name: ''
 substack_url: ''
-substack_tagline: 35 years of Enterprise Architecture, Agentic AI in regulated enterprises, neurodivergent systems thinking, and the craft of seeing clearly.
+substack_tagline: ''
 substack_post_email: ''
 handles:
-  linkedin: https://www.linkedin.com/in/garywallage/
-  github: https://github.com/gdwallage
-  website: https://garywallage.uk/
-  consulting_website: https://www.quattrotech.co.uk/
-  wedding_website: https://wedding.garywallage.uk/
-  family_website: https://family.garywallage.uk/
   substack: ''
   instagram: ''
   bluesky: ''
   tiktok: ''
+  website: https://garywallage.uk/
 ---
 
 # Author Persona Dossier: Gary (David) Wallage, BSc, MBCS
