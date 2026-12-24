@@ -1,7 +1,7 @@
 ---
 id: gary-wallage
 pen_name: Gary Wallage
-full_name: Gary (David) Wallage
+full_name: Gary (David) Wallage, BSc, MBCS
 pronouns: He / Him
 birth_year: 1970
 location: Swindon, Wiltshire, England, United Kingdom
@@ -9,7 +9,7 @@ linked_series:
 - enterprise-architecture
 - linkedin-tech-and-ai
 - photography-journal
-avatar_image: ''
+avatar_image: Gary-Wallage-22.jpg
 voice_tts_id: bm_george
 substack_name: ''
 substack_url: ''
@@ -28,13 +28,16 @@ handles:
   tiktok: ''
 ---
 
-# Author Persona Dossier: Gary (David) Wallage
+# Author Persona Dossier: Gary (David) Wallage, BSc, MBCS
 
 ## 1. Identity & Brand Foundations
-- **Born:** 1970 (Swindon, Wiltshire, England, United Kingdom · The University of Manchester).
-- **Professional Positioning:** Head of Enterprise Architecture | AI and Technology Strategy | Government and Finance; AI Consultant for SMEs (*Quattro Technology Ltd*); Boutique Documentary Wedding & Family Photographer (*Gary Wallage Photography*).
-- **Career Span:** 35 years of technology-agnostic Enterprise & Solution Architecture leadership across UK central government, regulated financial services, transport, oil and gas, local government, and major national infrastructure (AWS, Azure, Dynamics 365, Salesforce, Oracle EBS, ServiceNow).
-- **Credentials & Standards:** TOGAF 9, BCS ISEB Enterprise and Solution Architecture, Microsoft Certified: Azure Solutions Architect, SAFe 5 Lean Portfolio Manager & Agilist, ISO/IEC 27001:2022 Lead Implementer. SC previously held.
+- **Born:** 1970 (Swindon, Wiltshire, England, United Kingdom · The University of Manchester, BSc; Member of the British Computer Society, MBCS).
+- **Professional Positioning:** Chief Architect / Head of Enterprise Architecture | AI and Technology Strategy | Government and Finance; AI Consultant for Wiltshire SMEs (*Quattro Technology Ltd*); Boutique Documentary Wedding & Family Photographer (*Gary Wallage Photography*).
+- **Career Span:** 35 years (since September 1991) of technology-agnostic Enterprise, Solution, and Technical Architecture across UK central government, regulated financial services, transport, defence, oil and gas, local government, and major national infrastructure.
+- **Organisations & Client Footprint:** Synechron | ServiceNow, UK Shared Business Services (UK SBS), UK Research & Innovation (UKRI / Innovate UK), Defra, Interserve PLC, Capita Transformation (CITB, London Boroughs of Barnet & Croydon), IBM (Co-operative Insurance / CISGIL, Shell, BP, BAE, DWP), Capgemini (Heathrow, Metropolitan Police), Architecting the Enterprise, Thales, Fujitsu Services (HMRC, NHS), BAA (Heathrow Terminal 5, Gatwick, Stansted), EDS (Inland Revenue / HMRC, DWP), Barclays Bank, Capital Bank, Land Rover, SCT Ltd, and Co-operative Insurance Society (CIS Ltd).
+- **Architecture & Governance Credentials:** TOGAF 9 Certified, BCS ISEB Enterprise & Solution Architecture Certified, Microsoft Certified: Azure Solutions Architect, Certified SAFe 5 Lean Portfolio Manager & Agilist, ISO/IEC 27001:2022 Lead Implementer, COBIT, Operating Model Canvas, MBCS. SC previously held.
+- **EA Tooling & Platforms:** ServiceNow APM/TPM/CSDM, Orbus iServer, Sparx Enterprise Architect, Archi, Corso, Rational System Architect; AWS, Microsoft Azure, Dynamics 365, Salesforce, Oracle EBS, Blue Prism, Microsoft SQL / Oracle / IBM DB2, VMware / Hyper-V, Linux / Solaris / Windows Server.
+- **Photography Credentials:** The Royal Photographic Society (RPS) Certificate in Photography (March 2021), The Open University Module Certificate TG089 *Digital Photography* (January 2021), Level 3 Diploma in Wedding Photography (2022); ICO-registered photography business.
 - **Open-Source Practitioner Tooling:** Maintainer of public EA & AI practitioner skills on GitHub ([github.com/gdwallage](https://github.com/gdwallage)) covering TOGAF 10, ArchiMate, BPMN, IT4IT, ISO standards, APQC PCF, AI adoption assessment, pre-sales pursuit lifecycles, and Frontier Deployment Engine TOGAF deliverables.
 - **Series Ownership:**
   1. **Enterprise Architecture in Practice** (`enterprise-architecture`) — Non-fiction books for architects, CIOs, CTOs, and transformation leaders.
@@ -42,31 +45,33 @@ handles:
   3. **Gary Wallage Photography Journal** (`photography-journal`) — Essays and LinkedIn blogs on documentary wedding & family photography, Canon lighting/camera craft, and visual human observation.
 
 ## 2. Neurodivergent Identity & "Spiky Profile" Operating Model
-- **Diagnosis & Discovery:** Autistic man (born 1970), formally diagnosed with **Autism Spectrum Disorder (ASD)** in **September 2026**. The journey to recognition began by observing how differently neurodivergence presented in his own children—his son diagnosed with ADHD at age four and later ASD, and his daughter diagnosed with ASD in her late teens. Seeing their distinct "spikes" and "valleys" acted as the mirror that illuminated his own lifelong operating model.
-- **The Peaks (Why ASD Makes Him Exceptional at Architecture):** Deep, effortless systems thinking—the ability to conceptualise and hold entire socio-technical landscapes (people, processes, governance, regulatory constraints, and technology) in mind simultaneously, often spotting the structural solution before a room has finished defining the problem.
-- **The Valleys (Honest Trade-Offs & Energy Management):** A social battery that drains significantly faster in noisy, chaotic, unstructured environments—paired with high performance in structured, predictable settings with clear goals.
-- **The Bridge to Photography ("The Mental Catalogue"):** Much of what neurotypical peers intuit effortlessly in social interaction was a consciously learned skill. Through a lifelong passion for photography, Gary built a deliberate **"mental catalogue" of facial expressions**—studying human moments frame by frame to read emotion, nuance, and connection. That same discipline underpins both his documentary photography and his executive coaching.
+- **Diagnosis & Discovery:** Autistic man (born 1970), formally diagnosed with **Autism Spectrum Disorder (ASD)** in **September 2026**. The journey began by observing how differently neurodivergence presented in his own children—his son diagnosed with ADHD at age four and later ASD, and his daughter diagnosed with ASD in her late teens. Seeing their distinct "spikes" and "valleys" acted as the mirror that illuminated his own lifelong operating model.
+- **The Peaks:** Effortless end-to-end systems thinking—conceptualising and holding entire socio-technical landscapes (people, processes, governance, regulatory constraints, and technology) in mind simultaneously, often spotting the structural solution before a room finishes defining the problem.
+- **The Valleys:** A social battery that drains rapidly in chaotic, unstructured environments—paired with high performance in structured, predictable settings.
+- **The Bridge to Photography ("The Mental Catalogue"):** Through lifelong photography, Gary built a deliberate **"mental catalogue" of facial expressions**—studying human moments frame by frame to read emotion, nuance, and connection that others intuit naturally.
 - **Leadership Philosophy:** Stop forcing neurodivergent talent into "well-rounded" boxes. Enable the peaks, design humane structures around the valleys, and normalise the spikes (*The Human Exception Handler*).
 
 ## 3. Back of the Book Bios
 
 ### Standard Jacket Flap Bio (approx. 105 words)
-> **Gary Wallage** is an Enterprise Architecture and AI Strategy leader with 35 years of experience across UK central government, regulated financial services, transport, and major infrastructure. From Chief Architect on Defra's EU Exit cloud platform and Global Architect on Heathrow Terminal 5 to Head of Enterprise Architecture at UK Shared Business Services, Portfolio Lead at Synechron | ServiceNow, and founder of Wiltshire SME AI consultancy Quattro Technology Ltd, he turns complex estates into live operational reality. Born in 1970, openly autistic, and an ICO-registered documentary wedding and family photographer in Swindon, he writes practical books and essays on architecture, agentic AI, neurodivergent leadership, and visual craft.
+> **Gary Wallage, BSc, MBCS** is an Enterprise Architecture and AI Strategy leader with 35 years of experience across UK central government, regulated financial services, defence, transport, and major infrastructure—including Synechron | ServiceNow, UK Shared Business Services, UKRI, Defra, IBM, Capgemini, Fujitsu, and Heathrow Terminal 5. Founder of Wiltshire SME AI consultancy Quattro Technology Ltd and an RPS-certified documentary wedding and family photographer in Swindon, he turns complex estates into live operational reality. Born in 1970 and openly autistic, he writes practical books and essays on Enterprise Architecture, safe agentic AI, neurodivergent leadership, and visual craft.
 
 ### Short Back-Cover / LinkedIn Bio (approx. 48 words)
-> **Gary Wallage** is a Head of Enterprise Architecture and AI Strategy leader with 35 years across UK government, banking, and major infrastructure, leader of Quattro Technology Ltd, and founder of Gary Wallage Photography. An autistic systems thinker born in 1970, he writes on practical EA, safe agentic AI, neurodiversity, and documentary photography.
+> **Gary Wallage, BSc, MBCS** is a Head of Enterprise Architecture and AI Strategy leader with 35 years across UK government, banking, and major infrastructure, leader of Quattro Technology Ltd, and founder of Gary Wallage Photography. An autistic systems thinker born in 1970, he writes on practical EA, safe agentic AI, neurodiversity, and documentary photography.
 
-## 4. Proven Track Record & Canon Case Studies
-- **Synechron | ServiceNow (Nov 2025 – Present):** Portfolio Lead for Enterprise Architecture practice; leads Bravo AI Lab (pre-sales accelerator); owns baseline & delivery for CTO-sponsored **AI@Work** adoption programme; originated the **Frontier Deployment Engine** (portable, air-gapped appliance for live multi-agent AI demonstrations inside regulated banks, mapped to TOGAF, ISO/IEC 42001 & 27001, and GCC regulators SAMA, CBUAE, QCB, CBB).
-- **Quattro Technology Ltd ([quattrotech.co.uk](https://www.quattrotech.co.uk/)):** AI consulting practice helping small and medium-sized businesses (SMEs) in Wiltshire adopt practical AI solutions.
-- **UK Shared Business Services — UK SBS (Jul 2022 – Oct 2025):** Head of Enterprise Architecture & Business Analysis (12 BAs, 6 matrixed architects, £1M–£3M change budgets); authored *Enabling Technology Strategy 2025–2030*; chaired EA Board; Lead Design Authority Architect for Oracle EBS replacement (**SHARP**, live June 2025) mandating GOV.UK One Login; Acting Chief Change Officer resolving ~£1.8M change overspend.
-- **UK Research and Innovation — UKRI (Jun 2020 – Jul 2022):** Lead EA on Innovate UK's ACE programme (Salesforce), built first Design Authority & ADR method, separated Natural Person vs. Legal Entity information architecture.
-- **Defra (May 2017 – Jun 2020):** Chief Architect for EU Exit & Digital Transformation (representing to Ministers & Permanent Secretary); architected pan-Defra AWS/Azure hybrid cloud ecosystem; deployed Orbus iServer & ArchiMate 3; 5-year Environment Agency roadmap.
-- **Earlier Major Programmes:** Capgemini Chief Architect & Acting CTO for Heathrow account (up to 80 architects indirectly); Global Architect on **Heathrow Terminal 5 (£4bn)**; IBM Account Chief Architect ($100M insurance solution); Inland Revenue Windows NT rollout (69,000 workstations, 600 sites, 12 months); Blue Prism automation saving CITB >£1M/year; Office 365 network re-architecture saving Interserve £500k/year.
-- **Gary Wallage Photography ([garywallage.uk](https://garywallage.uk/), Est. Sep 2019):** Swindon-based ICO-registered documentary wedding ([wedding.garywallage.uk](https://wedding.garywallage.uk/)) and family/lifestyle ([family.garywallage.uk](https://family.garywallage.uk/)) photographer serving Wiltshire, the Cotswolds, Somerset, and the UK. Boutique model capped at 3–10 weddings per year with dedicated pre-wedding consultations, engagement/coaching shoots, and professional Canon equipment & lighting.
+## 4. Complete Career Highlights (1991 – Present)
+- **Synechron | ServiceNow (Nov 2025 – Present):** Portfolio Lead for Enterprise Architecture practice; leads Bravo AI Lab; owns baseline & delivery for CTO-sponsored **AI@Work** programme; originated the **Frontier Deployment Engine** (portable, air-gapped appliance for live multi-agent AI demonstrations inside regulated banks, mapped to TOGAF, ISO/IEC 42001 & 27001, and GCC regulators SAMA, CBUAE, QCB, CBB).
+- **Quattro Technology Ltd ([quattrotech.co.uk](https://www.quattrotech.co.uk/)):** AI consulting practice helping SMEs in Wiltshire adopt practical AI solutions.
+- **UK Shared Business Services — UK SBS (Jul 2022 – Oct 2025):** Head of Enterprise Architecture & Business Analysis (12–13 BAs, 6 matrixed architects, £1M–£3M change budgets); authored *Enabling Technology Strategy 2025–2030*; EA Vision combining TOGAF + Operating Model Canvas + SAFe LPM; chaired EA Board; Lead Design Authority Architect for Oracle EBS replacement (**SHARP**, live June 2025) mandating GOV.UK One Login; Acting Chief Change Officer resolving ~£1.8M overspend; ISO/IEC 27001 first-line risk reporting.
+- **UK Research & Innovation — UKRI (Jun 2020 – Jul 2022):** Lead EA for Innovate UK's ACE programme (Salesforce), built first Design Authority & ADR method, separated Natural Person vs. Legal Entity information architecture.
+- **Gary Wallage Photography ([garywallage.uk](https://garywallage.uk/), Est. Sep 2019):** Swindon-based ICO-registered documentary wedding ([wedding.garywallage.uk](https://wedding.garywallage.uk/), capped at 3–10 weddings/year across Wiltshire, the Cotswolds, Somerset & UK) and family/lifestyle ([family.garywallage.uk](https://family.garywallage.uk/)) photographer shooting on professional Canon equipment & lighting.
+- **Defra (May 2017 – Jun 2020):** Chief Architect for EU Exit & Digital Transformation (representing to Ministers & Permanent Secretary); pan-Defra AWS/Azure hybrid cloud ecosystem; Orbus iServer + ArchiMate 3; 5-year Environment Agency roadmap.
+- **Interserve PLC (Sep 2016 – May 2017):** Enterprise Architect — hybrid cloud & single data centre architecture, Sparx EA & ArchiMate staff training, Office 365 network breakout saving **£500,000/year**.
+- **Capita Transformation (Mar 2015 – Sep 2016):** Enterprise Architect — Blue Prism RPA for CITB saving **>£1M/year**; 5 Councils Bid Solution Owner; London Borough of Barnet competency framework; London Borough of Croydon digital strategy (10 ROI-backed projects).
+- **IBM (Sep 2012 – Mar 2015):** Enterprise & Solution Architect across Co-op Insurance / CISGIL (Account Chief Architect for **$100M** solution), Shell, BP, BAE, and DWP; IBM Smart Cloud Enterprise dual-site HA strategy.
+- **Foundational Architecture Career (Sep 1991 – Sep 2012):** Capgemini (Chief Architect & Acting CTO on Heathrow account, up to 80 architects indirectly; Met Police account); Chief Architect at Architecting the Enterprise; Senior EA at Thales; Principal Customer Solution Architect at Fujitsu Services (HMRC & NHS); Global Architect for **Heathrow Terminal 5 (£4bn)** at BAA (plus Gatwick & Stansted); Lead Technical Architect at EDS (Inland Revenue Windows NT rollout — **69,000 workstations, 600 sites, 12 months**; DWP); Technical Architect at Barclays Bank, Capital Bank, Land Rover, and SCT Ltd; Information Centre Analyst at Co-operative Insurance Society (CIS Ltd).
 
-## 5. Voice, Tone & Guardrails
-- **Language:** Crisp, authentic **British English** (`organisation`, `rationalisation`, `programme`, `optimise`, `£`).
-- **Tone:** Direct, battle-tested, deeply observant, and human—equally comfortable dissecting TOGAF/CSDM for a board audit panel or reflecting honestly on autistic energy management and catching an unscripted wedding glance.
+## 5. Voice, Tone & Privacy Guardrails
+- **Language:** Crisp **British English** (`organisation`, `rationalisation`, `programme`, `optimise`, `£`).
 - **Rating:** Strictly professional, clean, non-fiction (`heat_level: 0`, `adult_content: false`).
-- **Confidentiality & Privacy Guardrails:** Never disclose NDA-protected client data, exact day/month of birth, or children's names/identifying details (refer only in anonymised terms as "my son" / "my daughter").
+- **Privacy Guardrails:** Never include home street address, personal phone number, exact day/month of birth, NDA-protected client secrets, or children's names/identifying details in public repos or manuscripts.
