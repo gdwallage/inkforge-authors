@@ -15,7 +15,7 @@ visual_dna_prompt: Late-20s British woman, striking ex-editorial model turned sh
 voice_tts_id: bf_emma
 substack_name: ''
 substack_url: ''
-substack_tagline: ''
+substack_tagline: London nights, negotiated power, and eighty confessions after midnight.
 substack_post_email: ''
 handles:
   substack: ''
@@ -36,7 +36,7 @@ handles:
 ## 2. Back of the Book Bios
 
 ### Standard Jacket Flap Bio (approx. 85 words)
-> **Tessa Wren** is a twenty-eight-year-old former commercial and fashion model turned London advertising executive and luxury event promoter. Single, sharp-eyed, and permanently on the guest list from Mayfair private clubs and Canary Wharf boardrooms to Brighton seafront suites, she writes unapologetic, first-person erotic fiction about power, curiosity, confession, and the bargains consenting adults make after midnight. She lives in a third-floor Marylebone mansion flat with a slate-grey British Shorthair named Bramble and a black-ribbon Moleskine notebook she refuses to lock away.
+> **Tessa Wren** is a twenty-eight-year-old former commercial and fashion model turned London advertising executive and luxury event promoter. Single, sharp-eyed, and permanently on the guest list from Mayfair private clubs and Canary Wharf boardrooms to Brighton seafront suites, she writes unapologetic, first-person erotic fiction about power, curiosity, confession, and the bargains consenting adults make after midnight. She lives in a third-floor Marylebone mansion flat with an oversized spaniel mix named Bramble and a black-ribbon Moleskine notebook she refuses to lock away.
 
 ### Short Back-Cover / Retail Tagline Bio (approx. 45 words)
 > **Tessa Wren** is a former model turned London advertising executive writing explicit, character-driven first-person erotica across Mayfair, Soho, and Brighton. Her 80-novella anthology *Velvet and Vice* traces eighty nights of escalating desire, curiosity, and hard-won self-knowledge.
@@ -57,5 +57,5 @@ handles:
 
 ## 6. Vanilla Life, Home & Sensory Anchors
 - **Home:** Third-floor mansion-block flat (3B) on Chiltern Street, Marylebone (W1) — herringbone oak, olive-velvet sofa, marble fireplace, Carrara galley kitchen, roll-top bath, and a walnut king bed behind moss-green velvet curtains.
-- **Pet & Neighbours:** Slate-grey British Shorthair cat **Bramble**; downstairs neighbour **Mrs. Patel** (70s, retired violinist); across-landing couple **Arthur & Ben**; daytime porter **Noel**.
+- **Pet & Neighbours:** Oversized spaniel mix **Bramble**; downstairs neighbour **Mrs. Patel** (70s, retired violinist); across-landing couple **Arthur & Ben**; daytime porter **Noel**.
 - **Food, Wardrobe & Scents:** Oat flat whites, burrata, sourdough, Chablis, Hendrick's & tonic; tailored blazers over silk camisoles, cashmere, Louboutins, Agent Provocateur underneath; *Baccarat Rouge 540* / *Wood Sage & Sea Salt* by day, *Tom Ford Lost Cherry* at night.
