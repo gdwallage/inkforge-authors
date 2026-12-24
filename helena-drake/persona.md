@@ -12,7 +12,7 @@ visual_dna_prompt: 100% photorealistic editorial portrait of a striking 50-year-
   eye contact, tailored charcoal wool blazer over a deep emerald-green 22-momme silk
   collar, warm moody chiaroscuro lighting against mahogany bookshelves, natural skin
   texture, 85mm f/1.8 prime lens, never airbrushed CGI.
-voice_tts_id: vv_emma
+voice_tts_id: bf_isabella
 substack_name: The Uncut Margin
 substack_url: https://substack.com/@byhelenadrake
 substack_tagline: Suburban noir, neurodivergent senses, and the architecture of desire.
